@@ -125,15 +125,8 @@
   }
   .cover-box{position:relative}
   .cover-box img{
-    width:100%;height:auto;border-radius:8px;
+    width:100%;height:auto;border-radius:10px;
     box-shadow:0 22px 50px rgba(0,0,0,.45);
-  }
-  .cover-tag{
-    position:absolute;inset-inline-start:-10px;bottom:18px;
-    background:var(--gold);color:#1a1300;
-    font-weight:900;font-size:15px;
-    padding:8px 16px;border-radius:10px;
-    box-shadow:0 8px 18px rgba(0,0,0,.3);
   }
 
   /* ---------- sections ---------- */
@@ -258,7 +251,6 @@
   @media (max-width:860px){
     .hero-grid{grid-template-columns:1fr;gap:26px}
     .cover-box{max-width:330px;margin:0 auto}
-    .cover-tag{inset-inline-start:-6px;bottom:10px}
     .cards,.who,.steps{grid-template-columns:1fr}
     section{padding:42px 0}
     .final{flex-direction:column;align-items:stretch;text-align:center}
@@ -306,7 +298,6 @@
 
       <div class="cover-box">
         <img src="cover.jpg" width="564" height="736" alt="غلاف كتاب رمضان كريم — دليل الأسرة في الشهر الفضيل" fetchpriority="high">
-        <div class="cover-tag">22 صفحة</div>
       </div>
     </div>
   </div>

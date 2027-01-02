@@ -147,6 +147,8 @@
   footer{padding:26px 0 34px;font-size:13.5px;color:var(--muted)}
   footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center}
   footer a{color:#7a6320}
+  footer .lang a,footer .lang span{color:#6f5a17;border-color:#ddcfab}
+  footer .lang .on{background:#f0e4c4;color:#3a2f0a;border-color:#d9c79a}
 
   @media (max-width:860px){
     .hero-grid{grid-template-columns:1fr;grid-template-areas:"head" "cover" "body";row-gap:24px}
@@ -159,6 +161,7 @@
     .cta{max-width:none}
   }
   @media (max-width:430px){
+    .hide-sm{display:none}
     body{font-size:16px}
     .topbar .edition{font-size:11px}
     .lang a,.lang span{padding:5px 9px;font-size:12.5px}
@@ -173,7 +176,7 @@
 
 <div class="topbar">
   <div class="wrap">
-    <span class="edition">Ramadan Kareem &middot; English edition &middot; PDF</span>
+    <span class="edition"><span class="hide-sm">Ramadan Kareem &middot; </span>English edition &middot; PDF</span>
     <div class="lang" role="group" aria-label="Language">
       <a href="/ramadan-book/" hreflang="ar" lang="ar">العربية</a>
       <span class="on" aria-current="page">English</span>
